@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Vicky 👋
 
-<!--
-**vigneesh-22/vigneesh-22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.E. Computer Science and Engineering student** at Sri Sairam Engineering College, Chennai · **Class of 2028**
 
-Here are some ideas to get you started:
+I build practical projects across AI/ML, computer vision, Linux systems, cloud and DevOps, robotics, and IoT. I'm especially interested in projects that connect software with real-world systems and hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+- **Bachelor of Engineering, Computer Science and Engineering**
+- Sri Sairam Engineering College, Chennai
+- Expected graduation: 2028
+
+## Skills
+
+- **Programming:** Java, C, Python
+- **Linux and administration:** Linux, Red Hat Enterprise Linux, RHCSA, shell scripting
+- **Cloud and DevOps:** AWS, Podman, Docker fundamentals
+- **Development tools:** Flutter, Git, GitHub
+- **Areas of interest:** AI/ML, computer vision, robotics, IoT
+
+## Selected projects
+
+- [Kernova](https://github.com/vigneesh-22/kernova-desktop-ai) — Local-first Linux desktop assistant powered by Ollama.
+- [Rock Detection](https://github.com/vigneesh-22/Rock-Detection-) — Real-time rock detection using YOLO and OpenCV.
+- [SafeVel](https://github.com/vigneesh-22/safeVel-AI-Powered-Road-Accident-Detection-and-Emergency-Response) — ESP32 accident-detection and response prototype.
+- [Monify](https://github.com/vigneesh-22/Monify) — Offline-first personal finance app built with Flutter.
+- [Containerized Python Calculator](https://github.com/vigneesh-22/containerized-python-calculator) — Interactive Python calculator packaged with Podman.
+
+## Connect
+
+- [Portfolio](https://vigneesh-22.github.io/)
+- [GitHub](https://github.com/vigneesh-22)
+- [Email](mailto:viky007221@gmail.com)
